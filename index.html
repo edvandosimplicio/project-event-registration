@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR" ng-app="aplicacaoEvento">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Inscrição em Evento</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body ng-controller="inscricaoControl as ctrl">
+
+  <!-- banner -->
+<div class="evento-banner">
+  <img src="https://fv5-2.files.fm/thumb_show.php?i=88prx72j5a&view&v=1&PHPSESSID=190eca46a2bb7c6fda6bc81c493739b896a059a3" alt="Banner do Evento">
+</div>
+
+<!-- infos do evento -->
+<div class="evento-info">
+
+  <h2>1ª Encontro de Ciclistas no Recife - Comemoração do Dia Nacional do Ciclista</h2>
+  <p class="evento-data">
+    📅 19/08/2025 — 20/08/2025 • 05:00 - 12:00
+  </p>
+  <p class="evento-local">
+    📍 Avenida Alfredo Lisboa, s/n, Recife-PE, Brasil – na Praça Barão do Rio Branco
+  </p>
+
+</div>
+
+<!-- form e lista -->
+<div class="container">
+
+  <h1>Inscrição no Evento</h1>
+
+  <form name="formularioInscricao" ng-submit="ctrl.adicionarParticipante()" novalidate>
+    <input type="text" ng-model="ctrl.novoParticipante.nome" placeholder="Nome" required>
+    <input type="email" ng-model="ctrl.novoParticipante.email" placeholder="E-mail" required>
+    <button type="submit" ng-disabled="!ctrl.formularioValido()">INSCREVER</button>
+  </form>
+  <br>
+
+  <h2>Lista de Inscritos ({{ ctrl.participantes.length }})</h2>
+  <ul>
+    <li ng-repeat="p in ctrl.participantes track by $index">
+      {{ p.nome }} - {{ p.email }}
+    </li>
+  </ul>
+
+</div>
+</body>
+</html>
+
+<!-- Controller -->
+  <script src="lib/angular.min.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/model/eventoModel.js"></script>
+  <script src="js/controller/inscricaoController.js"></script>
+  
+</html>
