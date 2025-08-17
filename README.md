@@ -1,4 +1,4 @@
-# 📋 Inscrição em Evento - AngularJS (MVC)
+# 📋 Inscrição em Evento - AngularJS
 
 Este é um projeto simples desenvolvido para demonstrar conhecimentos em **AngularJS** e organização de código utilizando o padrão **MVC**.
 
@@ -13,7 +13,7 @@ Criar uma página onde o usuário possa:
 - **HTML5**
 - **CSS3**
 - **JavaScript**
-- **AngularJS 1.x** (usando padrão MVC)
+- **AngularJS 1.x**
 
 ## 🚀 Como Executar
 1. Baixe ou clone este repositório.
@@ -23,7 +23,6 @@ Criar uma página onde o usuário possa:
 
 ## 📌 Observações
 - Todo o armazenamento é feito **em memória.**
-- O foco deste projeto é demonstrar **organização e uso do AngularJS.**
 
 ---
 Edvando S. Silva.
